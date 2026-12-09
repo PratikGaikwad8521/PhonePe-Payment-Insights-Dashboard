@@ -57,3 +57,9 @@ The report is built on a **Star Schema** in Power BI connecting two fact/dimensi
 ## Tools Used
 * **Power BI Desktop** (Power Query M, Data Modeling, DAX, Custom Tooltips, Interactive Reporting)
 * **Microsoft Excel** (Source Data Storage & Validation)
+
+---
+
+## Connect With Me
+- **GitHub:** https://www.linkedin.com/in/pratik-gaikwad-0b0448447/
+- **LinkedIn:** https://github.com/PratikGaikwad8521
